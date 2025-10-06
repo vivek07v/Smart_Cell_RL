@@ -1,0 +1,16 @@
+# SmartCellRL Dependencies
+numpy==1.23.1
+numba
+scipy
+ray[default,air,tune,rllib,serve]==2.4.0
+gymnasium
+torch==2.0.0
+torch-tb-profiler==0.4.1
+torchaudio==2.0.1
+torchvision==0.15.1
+tensorboard
+tensorflow_probability==0.24.0
+pydantic==1.10.18
+matplotlib
+seaborn
+jupyter
